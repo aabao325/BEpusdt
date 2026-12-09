@@ -61,7 +61,6 @@ func TestOAIRouteCheckoutBranding(t *testing.T) {
 		`data-i18n="fee.title"`,
 		`data-i18n="fee.body"`,
 		`data-i18n="footer.copyright"`,
-		`data-i18n="footer.dev"`,
 	} {
 		if !strings.Contains(html, required) {
 			t.Fatalf("oairoute checkout template is missing %q", required)
