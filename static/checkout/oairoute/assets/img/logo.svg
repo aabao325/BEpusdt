@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="oai-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="0.5" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <!-- IconA: 六瓣花结 + 中心六边形 -->
+  <g fill="none" stroke="url(#oai-grad)" stroke-width="4.5" stroke-linecap="butt">
+    <path d="M 32 6 Q 41.24 16.0 54.52 19"/>
+    <path d="M 54.52 19 Q 50.48 32 54.52 45"/>
+    <path d="M 54.52 45 Q 41.24 48.0 32 58"/>
+    <path d="M 32 58 Q 22.76 48.0 9.48 45"/>
+    <path d="M 9.48 45 Q 13.52 32 9.48 19"/>
+    <path d="M 9.48 19 Q 22.76 16.0 32 6"/>
+  </g>
+  <path d="M 32 24 L 38.93 28 L 38.93 36 L 32 40 L 25.07 36 L 25.07 28 Z" fill="url(#oai-grad)"/>
+</svg>
