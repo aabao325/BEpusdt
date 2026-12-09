@@ -417,7 +417,7 @@ button {
     border-radius: 12px;
     background: var(--control);
     color: var(--muted);
-    padding: 10px 12px;
+    padding: 0 12px;
     cursor: pointer;
     text-align: left;
 }
@@ -431,6 +431,8 @@ button {
     background: var(--soft);
     color: var(--muted);
     font-weight: 800;
+    line-height: 1;
+    padding: 0;
 }
 
 .checkout-step strong {
@@ -1466,6 +1468,14 @@ code {
     font-weight: 800;
     font-variant-numeric: tabular-nums;
     letter-spacing: 0.01em;
+}
+
+/* 冒号单独降字重，避免和数字一起发粗 */
+.countdown .time-sep {
+    margin: 0 2px;
+    font-size: 0.6em;
+    font-weight: 300;
+    opacity: 0.45;
 }
 
 /* 转账说明里的关键信息加粗 */
